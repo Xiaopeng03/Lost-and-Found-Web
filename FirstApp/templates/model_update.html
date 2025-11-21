@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>MyWeb</title>
+</head>
+<body>
+    <Form method="Post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">更新</buttonb>
+    </Form>
+</body>
+</html>
